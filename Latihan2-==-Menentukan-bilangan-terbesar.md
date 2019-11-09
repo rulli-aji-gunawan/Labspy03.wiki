@@ -1,0 +1,1 @@
+![Latihan2 == Menentukan bilangan terbesar](https://user-images.githubusercontent.com/56189248/68530247-63c38a80-0339-11ea-8da5-62e7ca02bd7a.png)
