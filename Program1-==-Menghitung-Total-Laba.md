@@ -1,0 +1,1 @@
+![Program1 == Menghitung Total Laba](https://user-images.githubusercontent.com/56189248/68530371-39260180-033a-11ea-9507-47b039c05d67.png)
